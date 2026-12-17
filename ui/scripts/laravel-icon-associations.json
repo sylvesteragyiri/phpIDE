@@ -1,0 +1,31 @@
+{
+  "$comment": "phpIDE additions to Material Icon Theme for Laravel projects. Each name maps to candidate icon IDs; the first one that exists in the installed theme is used. Names already mapped by the theme are left alone.",
+  "folders": {
+    "http": ["folder-http", "folder-api"],
+    "listeners": ["folder-listener", "folder-event"],
+    "notifications": ["folder-notification", "folder-mail"],
+    "exceptions": ["folder-error", "folder-exception"],
+    "requests": ["folder-request", "folder-api"],
+    "factories": ["folder-factory", "folder-generator"],
+    "bootstrap": ["folder-core", "folder-app"],
+    "livewire": ["folder-livewire", "folder-components"],
+    "filament": ["folder-filament", "folder-admin"],
+    "traits": ["folder-trait", "folder-mixin", "folder-shared"],
+    "concerns": ["folder-trait", "folder-mixin", "folder-shared"],
+    "actions": ["folder-action", "folder-functions"],
+    "observers": ["folder-event"],
+    "casts": ["folder-class"],
+    "framework": ["folder-core"]
+  },
+  "files": {
+    "web.php": ["routing", "laravel"],
+    "api.php": ["routing", "laravel"],
+    "console.php": ["routing", "laravel"],
+    "channels.php": ["routing", "laravel"],
+    "pint.json": ["laravel"],
+    "composer.json": ["composer", "php"],
+    "composer.lock": ["composer", "lock"],
+    ".env": ["tune"],
+    "pest.php": ["pest", "test-php", "php"]
+  }
+}
